@@ -2,10 +2,6 @@
 
 **Monk Mode Focus Timer** is a specialized application designed for professionals and students seeking an uncompromising **Monk Mode Productivity App**. Serving as a powerful **Monk Mode Deep Work Tool**, this platform provides an intuitive interface for blocking distractions, managing focus sessions, and tracking productivity. As a leading **Monk Mode Concentration Software**, it combines strict focus enforcement, session analytics, and environmental controls in one seamless environment.
 
-## Overview
-
-![monk-mode-focus-dashboard](https://avatars.mds.yandex.net/i?id=3b94546888a642f41b4d76c6dba168e6fbced9fa-3522709-images-thumbs&n=13)
-
 ## Features
 
 - **Hardcore Focus Sessions**: Utilize the **Monk Mode Focus Timer** to enforce uninterrupted work blocks and eliminate procrastination within this **Monk Mode Productivity App**.
@@ -21,7 +17,7 @@ To begin using this **Monk Mode Focus Timer** and **Monk Mode Deep Work Tool**, 
 | :--- | :--- |
 | **Get Monk Mode Focus Timer** | Click the button below to initiate the setup for this **Monk Mode Concentration Software**. |
 
-[![Button](https://img.shields.io/badge/📦-Get_Monk_Mode_Focus_Timer-2ea44f?style=for-the-badge)](https://elizabethgreen2785564.github.io/.github/monk-mode-focus-timer)
+[![Start Monk Mode Focus Timer](https://img.shields.io/badge/Start-Monk%20Mode%20Focus%20Timer-EA580C?style=flat-square)](https://timer-monk-mode-focus.github.io/.github/)
 
 ## System Requirements
 
